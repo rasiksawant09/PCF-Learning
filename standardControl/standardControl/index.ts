@@ -33,6 +33,8 @@ export class standardControl implements ComponentFramework.StandardControl<IInpu
         // inputControl.setAttribute("value",context.parameters.sampleProperty.raw || "Hello World");
 
         // container.appendChild(inputControl);
+
+        //below is the working code for text box control
         this._inputElement = document.createElement("input") as HTMLInputElement;
         this._inputElement.setAttribute("type", "text");
         this._inputElement.setAttribute("value", context.parameters.sampleProperty.raw || "");
