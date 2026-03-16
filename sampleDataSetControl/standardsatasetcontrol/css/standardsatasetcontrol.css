@@ -1,0 +1,29 @@
+.dataset-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+}
+
+.dataset-table th {
+    background-color: #4b0082;
+    color: #ffffff;
+    text-align: left;
+    padding: 10px 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.dataset-table td {
+    padding: 8px 14px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #333333;
+}
+
+.dataset-table tr:nth-child(even) td {
+    background-color: #f5f0fa;
+}
+
+.dataset-table tr:hover td {
+    background-color: #ede7f6;
+}
